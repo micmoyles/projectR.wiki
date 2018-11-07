@@ -14,12 +14,12 @@ Failures 1 & 2 can be demonstrated by kill the database container using the comm
 `sudo pkill -u 999 mysqld`
 The API will notice the connection go down but will remain active issuing an appropriate response json
 
-`{"message": "Hello, patrick! Your birthday is in 181 days"}`
-`{"message": "Hello, patrick! Your birthday is in 181 days"}`
-`projectr_database-container_1_2aae54302dbc exited with code 0`
-`michael@mmoyles-workstation-1:~/workspace/projectR$ sudo pkill -u 999 mysqld `
-`{"message": "Error Reading from Database"}`
-`{"message": "Error Reading from Database"}`
+`{"message": "Hello, patrick! Your birthday is in 181 days"}`<br>
+`{"message": "Hello, patrick! Your birthday is in 181 days"}`<br>
+`michael@mmoyles-workstation-1:~/workspace/projectR$ sudo pkill -u 999 mysqld`<br> 
+`projectr_database-container_1_2aae54302dbc exited with code 0`<br>
+`{"message": "Error Reading from Database"}`<br>
+`{"message": "Error Reading from Database"}`<br>
 
 
 3. **Load Balancing**
