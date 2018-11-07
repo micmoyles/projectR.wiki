@@ -14,7 +14,7 @@ This will require you to have a MySQL database configured with the appropriate t
 
 Recommended deployment is within the docker setup defined in docker-compose.yaml which addresses some of the points raised in the exercise. This will launch 5 containers
 * 3 API front end handling http requests (python/flask/flaskRESTful)
-* 1 Database (MySQL)
+* 1 Database (MySQL) which will be configured with the appropriate database, table and some initial entries (setup.sql)
 * 1 Load Balancer (Nginx)
 
 To build and launch this on a linux system, execute the following two commands
