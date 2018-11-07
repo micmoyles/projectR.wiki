@@ -5,4 +5,3 @@ There are 2 pages in the side bar covering
 
 A system design diagram has been sent in the email response.
 
-![](https://raw.githubusercontent.com/micmoyles/projectR/master/systemDiagram.jpg)
