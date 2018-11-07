@@ -1,4 +1,6 @@
-There are 3 pages in the side bar
+There are 2 pages in the side bar covering
 1. Code & How to run
-2. System Design 
-3. Ensuring Uptime
+&
+2. Ensuring Uptime
+
+A system design diagram has been sent in the email response.
