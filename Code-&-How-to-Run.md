@@ -12,7 +12,7 @@ This will require you to have a MySQL database configured with the appropriate t
     `user: username`<br>
     `password: p@ssw0rd`<br>
 
-Recommended deployment is within the docker setup defined in docker-compose.yaml. This will launch 5 containers
+Recommended deployment is within the docker setup defined in docker-compose.yaml which addresses some of the points raised in the exercise. This will launch 5 containers
 * 3 API front end handling http requests (python/flask/flaskRESTful)
 * 1 Database (MySQL)
 * 1 Load Balancer (Nginx)
