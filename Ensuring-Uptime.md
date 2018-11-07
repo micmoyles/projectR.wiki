@@ -34,5 +34,5 @@ This has been achieved by launching 3 instances of the API, each in distinct con
 In the event of one of the api containers going down, the load balancer is configured to remove it from the round robin after 5 failures in 30s (this should be enough time for docker to restart the container should it detect a failure)
 
 Areas to improve
-1. Single point of failure in the outwards facing load balancer
-2. An alerting framework to produce a notification if any of the containers fail and cannot be restarted
+1. Single point of failure in the outwards facing load balancer.
+2. An alerting framework to produce a notification if any of the containers fail and cannot be restarted.
