@@ -1,7 +1,7 @@
-There are 2 pages in the side bar covering
+There are  pages in the side bar covering
 1. Code & How to run
-&
 2. Ensuring Uptime
+3. System Design
 
-A system design diagram has been sent in the email response.
+
 
